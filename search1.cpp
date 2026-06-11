@@ -1,4 +1,4 @@
-#include <iostream>
+##include <iostream>
 #include <string>
 using namespace std;
 
@@ -9,8 +9,8 @@ public:
     Node *leftchild;
     Node *rightchild;
 
-    // Contructor for the mode class
-    Node (string i, Node *1, Node *r)
+    // Constructor for the node class
+    Node(string i, Node *l, Node *r)
     {
         info = i;
         leftchild = l;
@@ -25,8 +25,8 @@ public:
 
     BinaryTree()
     {
-        ROOT = NULL; // initializing ROOT to NULL
+        ROOT = NULL; // Initializing ROOT to nul
     }
 
-    //insert a node in the binary search tree
-}
+    // Insert a node in the binary search tree
+    
